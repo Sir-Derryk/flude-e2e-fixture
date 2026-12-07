@@ -1,8 +1,8 @@
 name: E2E against live control-plane
 
+# Started hourly by Cloud Scheduler (project flude-worker, Workflow flude-e2e-dispatch) through workflow_dispatch;
+# the GitHub cron was removed on 2026-12-07 because GitHub skipped most scheduled runs.
 on:
-  schedule:
-    - cron: '17 * * * *'
   workflow_dispatch:
 
 jobs:
